@@ -4,7 +4,7 @@ const { join } = require('node:path');
 
 async function main() {
   const dir = await fs.mkdtemp(join(tmpdir(), 'fsd-'));
-  const file = join(dir, 'notes.txt');
+  const file = join(dir, 'notes.txt') ;
   try {
     await fs.writeFile(file, 'First entry');
     console.log('Created:', await fs.readFile(file, 'utf8'));
