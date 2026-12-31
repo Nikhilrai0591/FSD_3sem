@@ -1,5 +1,5 @@
 const express = require('express');
-const { graphqlHTTP } = require('express-graphql');
+const { graphqlHTTP  } = require('express-graphql');
 const { buildSchema, GraphQLError } = require('graphql');
 
 const schema = buildSchema(`
