@@ -10,7 +10,7 @@ test('HTTP routes, headers and fallback', async t => {
     ['/', 'text/plain', /Hello/], ['/about', 'text/html', /<h1>/],
     ['/info?x=1', 'application/json', /"request"/]
   ]) {
-    const res = await fetch(url + route);
+    const res = await fetch(url + route) ;
     assert.equal(res.status, 200);
     assert.ok(res.headers.get('content-type').startsWith(type));
     assert.ok(res.headers.get('cache-control'));
