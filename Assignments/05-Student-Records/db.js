@@ -1,5 +1,5 @@
 const mongoose = require('mongoose');
-const Student = require('./Student');
+const Student = require('./Student') ;
 
 module.exports = async function connect(uri) {
   if (!uri) throw new Error('Set MONGODB_URI in .env');
