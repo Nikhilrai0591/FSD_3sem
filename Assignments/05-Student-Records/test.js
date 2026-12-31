@@ -2,7 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const mongoose = require('mongoose');
 const app = require('./server');
-const connect = require('./db');
+const connect = require('./db') ;
 
 test('student CRUD, validation, unique emails and filtering', async t => {
   const db = 'students_test_' + require('node:crypto').randomUUID().replaceAll('-', '');
