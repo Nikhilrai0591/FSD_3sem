@@ -11,7 +11,7 @@ Five assignments and ten lab experiments covering Node.js, Express, GraphQL and 
 
 ## Assignments
 
-| No. | Project | Run |
+| No. | Project | Run  |
 | --- | --- | --- |
 | 01 | [Product management REST API](Assignments/01-Product-API/) | `npm start` |
 | 02 | [Reading Room library manager](Assignments/02-Library/) | `npm start` |
