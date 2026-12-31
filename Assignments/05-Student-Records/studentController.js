@@ -6,7 +6,7 @@ function validBody(body) {
     if (key === 'age') return Number.isSafeInteger(value) && value >= 18;
     return ['name', 'email', 'course', 'enrollmentDate'].includes(key)
       && typeof value === 'string' && value.trim().length > 0;
-  });
+  }) ;
 }
 
 function sendRecord(res, student) {
