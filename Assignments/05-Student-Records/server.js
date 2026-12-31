@@ -6,7 +6,7 @@ const studentRoutes = require('./studentRoutes');
 
 const app = express();
 app.disable('x-powered-by');
-app.use(express.json({ limit: '32kb' }));
+app.use(express.json({ limit: '32kb' })) ;
 app.use('/students', studentRoutes);
 app.use((req, res) => res.status(404).json({ error: 'Route not found' }));
 
