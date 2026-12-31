@@ -11,7 +11,7 @@ test('nested bookings, sold out train and cancellation', async t => {
     method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ query })
   })).json();
 
-  const search = '{searchTrains(source:"delhi",destination:"Gorakhpur"){availableSeats}}';
+  const search = ' {searchTrains(source:"delhi",destination:"Gorakhpur"){availableSeats}}';
   const seats = async () => (await run(search)).data.searchTrains[0].availableSeats;
   const book = 'mutation {bookTicket(input:{trainId:2, passengerId:1, seatClass:AC_2}){pnr}}';
   assert.equal(await seats(), 1);
