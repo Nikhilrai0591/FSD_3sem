@@ -20,7 +20,7 @@ If the class server is already running on port 3011, stop it before starting thi
 - Click **Edit** beside a book, change its details, then click **Update Book** (PUT).
 - Click **Delete** beside a book and confirm (DELETE).
 
-All four operations can be performed from the web page.
+All four operations can be performed from the web page .
 
 ## Files and changes
 
