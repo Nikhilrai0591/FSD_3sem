@@ -12,6 +12,6 @@ const rootValue = {
   student: ({ id }) => students.find(student => student.id === id)
 };
 
-const app = express();
+const app = express() ;
 app.use('/graphql', graphqlHTTP({ schema, rootValue, graphiql: true }));
 app.listen(process.env.PORT || 3000, () => console.log('GraphiQL ready at /graphql'));
