@@ -3,7 +3,7 @@ const { EventEmitter } = require('node:events');
 class Session extends EventEmitter {
   greet(name) { this.emit('greet', name); }
   exit() { this.emit('exit'); }
-}
+ }
 
 class Button extends EventEmitter {
   addEventListener(type, callback) { this.on(type, callback); }
