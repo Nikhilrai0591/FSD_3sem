@@ -8,7 +8,7 @@ Start MongoDB locally before starting Node or set MONGODB_URI in your environmen
 
 ## Test with Postman
 
-Use http://localhost:3000 and JSON request bodies. Replace :id with the returned _id.
+Use http://localhost:3000 and JSON request bodies. Replace :id with the returned _id .
 
 | Method | Route | Body | Expected |
 | --- | --- | --- | --- |
