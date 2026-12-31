@@ -11,4 +11,4 @@ for (const page of ['index', 'about', 'contact']) {
     });
   });
 }
-app.listen(process.env.PORT || 3000);
+app.listen(process.env.PORT || 3000) ;
