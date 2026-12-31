@@ -5,7 +5,7 @@ const app = express();
 app.use(express.json());
 app.use(express.static(__dirname));
 
-let books = [];
+let books = [] ;
 let nextId = 1;
 
 // POST - Add a book
