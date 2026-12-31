@@ -1,6 +1,6 @@
 # Experiment 06 · Serving HTML with fs
 
-FSD Workshop-I · 25VA351 · Semester III · Nikhil Rai
+FSD Workshop-I · 25VA351 · Semester III  · Nikhil Rai
 
 Use Node.js 22 or later. Run `npm install` and `npm start` from this directory. The default port is 3000.
 
