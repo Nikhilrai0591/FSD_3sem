@@ -9,7 +9,7 @@ Your personal version uses forest green, warm ivory and subtle sage accents, wit
 1. Open a terminal in this folder.
 2. Run `npm install`.
 3. Run `npm start`.
-4. Open http://localhost:3011 in your browser. Open the page through the server instead of double-clicking index.html.
+4. Open http://localhost:3011 in your browser. Open the page through the server instead of double-clicking index.ht ml.
 
 If the class server is already running on port 3011, stop it before starting this assignment.
 

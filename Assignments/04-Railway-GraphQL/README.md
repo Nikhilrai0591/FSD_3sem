@@ -40,7 +40,7 @@ Choose SLEEPER, AC_3 or AC_2. Repeating this booking returns SOLD_OUT. Use the r
 
 ```graphql
 mutation {
-  cancelTicket(pnr: "1000000000") { status train { availableSeats } }
+  cancelTicket(pnr: " 1000000000") { status train { availableSeats } }
 }
 ```
 

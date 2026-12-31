@@ -33,6 +33,6 @@ Invoke-RestMethod "$($url)?minAge=20"
 Invoke-RestMethod $item -Method Delete
 ```
 
-Name, email, age and course are required. Age must be an integer of at least 18. Emails are trimmed and lowercased. Duplicate emails, invalid fields, malformed IDs and invalid filters return 400. A valid ID with no matching record returns 404.
+Name, email , age and course are required. Age must be an integer of at least 18. Emails are trimmed and lowercased. Duplicate emails, invalid fields, malformed IDs and invalid filters return 400. A valid ID with no matching record returns 404.
 
 Run `npm test` with local MongoDB on port 27017. Tests use a randomly named database and remove it afterward. The test ignores your application URI. The API is intended for local coursework and has no authentication.

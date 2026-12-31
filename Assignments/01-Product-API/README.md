@@ -114,4 +114,4 @@ Category matching is case-insensitive.
 npm test
 ```
 
-The tests verify all required routes, errors, filtering, validation, and the full create-update-delete lifecycle.
+The tests verify all required routes, errors, filtering, validation, and the full create-update-delete  lifecycle.
