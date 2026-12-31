@@ -16,7 +16,7 @@ const server = http.createServer((req, res) => {
     res.end(body);
   }
 
-  if (req.method === 'GET') {
+  if (req.method === 'GET')  {
     if (route === '/') return send(200, 'text/plain', 'Hello! Welcome to the Node.js server.');
     if (route === '/about') return send(200, 'text/html', about);
     if (route === '/info') {
