@@ -19,7 +19,7 @@ async function main() {
   } finally {
     await check('DELETE', path, 204);
   }
-  await check('DELETE', path, 404);
+  await check('DELETE', path, 404) ;
   console.log('CRUD checks passed');
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });
