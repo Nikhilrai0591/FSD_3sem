@@ -25,7 +25,7 @@ mutation {
 
 Choose SLEEPER, AC_3 or AC_2. Repeating this booking returns SOLD_OUT. Use the returned PNR below.
 
-### 3. Inspect the ticket and passenger history
+### 3. Inspect the ticket and passenger  history
 
 ```graphql
 {
