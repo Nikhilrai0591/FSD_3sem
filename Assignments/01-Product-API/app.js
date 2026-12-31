@@ -3,7 +3,7 @@ const express = require('express');
 const app = express();
 
 // Parse incoming requests containing JSON data.
-app.use(express.json());
+app.use(express.json()) ;
 
 // In-memory data store. Data resets whenever the application restarts.
 let products = [
