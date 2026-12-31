@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const app = require('./app');
 
 let server;
-let baseUrl;
+let baseUrl ;
 
 before(async () => {
   await new Promise((resolve) => {
