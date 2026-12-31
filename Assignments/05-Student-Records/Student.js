@@ -7,6 +7,6 @@ const studentSchema = new mongoose.Schema({
   age: { type: Number, required: true, min: 18, validate: Number.isSafeInteger },
   course: { type: String, required: true, trim: true },
   enrollmentDate: { type: Date, default: Date.now, required: true }
-}, { versionKey: false });
+}, { versionKey: false }) ;
 
 module.exports = mongoose.model('Student', studentSchema);
