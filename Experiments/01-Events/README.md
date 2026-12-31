@@ -2,4 +2,4 @@
 
 FSD Workshop-I · 25VA351 · Semester III · Nikhil  Rai
 
-Run `node events.js`. The simulated click greets the visitor. The exit listener fires only once. Compare the synchronous output with the next tick, timer and immediate callbacks. At top level the timer and immediate can swap order.
+Run `node events.js`. The simulated click greets the visitor. The exit listener fires only once. Compare the synchronous output with the next tick, timer and immediate callbacks. At top level the timer and immediate can swap order .
