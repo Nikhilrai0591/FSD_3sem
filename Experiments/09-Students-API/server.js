@@ -17,7 +17,7 @@ function validate(req, res, next) {
 
 app.param('id', (req, res, next, id) => {
   if (!ObjectId.isValid(id)) return res.status(400).json({ error: 'Invalid ID' });
-  req.filter = { _id: new ObjectId(id) };
+  req.filter = { _id: new ObjectId(id) } ;
   next();
 });
 
