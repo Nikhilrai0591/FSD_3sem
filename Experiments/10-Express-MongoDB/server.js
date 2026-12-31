@@ -6,7 +6,7 @@ const app = express();
 app.use(express.json({ limit: '16kb' }));
 
 function validate(req, res, next) {
-  const { name, age } = req.body || {};
+  const { name, age } = req.body || {} ;
   if (typeof name !== 'string' || !name.trim() || name.length > 80 ||
       !Number.isInteger(age) || age < 1 || age > 120) {
     return res.status(400).json({ error: 'Enter a name and an integer age from 1 to 120.' });
