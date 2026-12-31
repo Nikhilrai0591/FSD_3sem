@@ -7,5 +7,5 @@ Use Node.js 22 or later. Run `npm install` and `npm start` from this directory. 
 Open http://localhost:3000/graphql and run this query in GraphiQL. The resolver selects one student by ID. An unknown ID returns null.
 
 ```graphql
-{ student(id: "1") { name age } students { id name } }
+{ student(id: "1") { name age } students { id name  } }
 ```
