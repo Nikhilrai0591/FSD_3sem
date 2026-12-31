@@ -5,7 +5,7 @@ const result = students.insertMany([
   { name: 'Sara', age: 22 },
   { name: 'Riya', age: 23 },
   { name: 'Dev', age: 20 }
-]);
+]) ;
 print('All students older than 20');
 printjson(students.find({ age: { $gt: 20 } }).toArray());
 const ids = Object.values(result.insertedIds);
