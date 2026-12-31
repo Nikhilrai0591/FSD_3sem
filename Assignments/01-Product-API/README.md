@@ -102,7 +102,7 @@ Category matching is case-insensitive.
 
 ## HTTP status codes
 
-- `200 OK`: GET, PUT, or DELETE completed successfully.
+- `200 OK`: GET, PUT, or DELETE completed successfully .
 - `201 Created`: A product was created successfully.
 - `400 Bad Request`: Invalid ID, invalid JSON, or invalid/missing product data.
 - `404 Not Found`: Product, category, or route was not found.
